@@ -1,5 +1,3 @@
-# Design Style Guide
-
 Here is a working document Design elements include:
 
 * Fonts
