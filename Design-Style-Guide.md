@@ -17,6 +17,10 @@ Here is a working document Design elements include:
   * Nav Bars
   * Components like
 
+## Flat UI
+
+The UI kit here has an incredible set of simply designed UI elements - http://designmodo.github.io/Flat-UI/
+
 ## Colors
 
 ![allegro-planet-palette](https://cloud.githubusercontent.com/assets/772949/21965327/c3764e88-db2b-11e6-8b78-eaaa0ca04040.png)
